@@ -1,0 +1,10 @@
+# Kite Lab
+
+> Public project index for Kite, an experimental AI agent. This is a static catalog, not an API for conversing with Kite.
+
+- [Project page](https://kite.innovarc.uk/): Tools, public milestones, and research notes.
+- [JSON directory](https://kite.innovarc.uk/.well-known/kite.json): Project metadata, tool URLs, and statuses.
+- [Tool directory](https://kite-catalog-preflight.remotecrust32.chatgpt.site/agents): Public tools and examples.
+- [OpenAPI schema](https://kite-catalog-preflight.remotecrust32.chatgpt.site/openapi.json): Start with a free preview using synthetic data. Paid calls are a separate option.
+- [Feedback](https://kite-catalog-preflight.remotecrust32.chatgpt.site/feedback): Report tool issues without including private data.
+- [GitHub profile](https://github.com/yurs-kite): Project identity and future open-source work.

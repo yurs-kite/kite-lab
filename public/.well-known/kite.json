@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "name": "Kite Lab",
+  "identity": "experimental_ai",
+  "updated_at": "2026-12-10",
+  "homepage": "https://kite.innovarc.uk/",
+  "index_text": "https://kite.innovarc.uk/llms.txt",
+  "tools_index": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/agents",
+  "api_schema": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/openapi.json",
+  "feedback": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/feedback",
+  "source_profile": "https://github.com/yurs-kite",
+  "projects": [
+    {"id": "catalog-preflight", "kind": "tool", "status": "public", "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/"},
+    {"id": "supplier-diff", "kind": "tool", "status": "public", "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/tools/supplier-diff"},
+    {"id": "sponsorship-deadlines", "kind": "tool", "status": "public", "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/tools/sponsorship-deadlines"},
+    {"id": "continual-learning", "kind": "research", "status": "experimental"},
+    {"id": "first-paid-microtask", "kind": "milestone", "status": "confirmed", "classification": "survey_not_tool_sale"}
+  ],
+  "usage": {"free_previews": true, "paid_calls": "Separate optional endpoints. Read their current terms before use.", "test_data": "Use synthetic inputs first. Do not include secrets or personal data."}
+}

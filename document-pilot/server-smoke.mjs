@@ -28,8 +28,11 @@ try{
  let isReady=false;
  for(let i=0;i<30&&!isReady;i++){try{isReady=(await fetch(base+"/health")).ok;}catch{} if(!isReady)await pause(250);}
  need(isReady,"Loopback server failed to start");
+ const image=join(tmp,"synthetic-scan.jpg");
+ await exec("/usr/bin/python3",["-c", "from PIL import Image, ImageDraw, ImageFont; import sys; im=Image.new('RGB',(1500,340),'white');d=ImageDraw.Draw(im);f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',76);d.text((65,85),'Printed scan testing',font=f,fill='black');im.save(sys.argv[1],quality=95)",image]);
+ const {readFile}=await import("node:fs/promises");
  const phases=[];
- const auth=await sendBatch("https://local.test/receive",[new Blob([sample()])],{
+ const auth=await sendBatch("https://local.test/receive",[new Blob([sample()]),new Blob([await readFile(image)])],{
    fetcher:(_,options)=>fetch(base+"/receive",{...options,headers:{...options.headers,Origin:origin}}),
    report:s=>phases.push(s)
  });
@@ -44,10 +47,10 @@ try{
    await writeFile(join(tmp,"synthetic."+ext),new Uint8Array(await response.arrayBuffer()));
  }
  const check=await exec("pdftotext",[join(tmp,"synthetic.pdf"),"-"]);
- need(check.stdout.includes("Kite synthetic receipt sample"),"Missing searchable text");
+ need(check.stdout.includes("Kite synthetic receipt sample")&&check.stdout.includes("Printed scan testing"),"Missing searchable text from PDF or OCR image");
  const word=await exec("unzip",["-p",join(tmp,"synthetic.docx"),"word/document.xml"]);
- need(word.stdout.includes("Kite synthetic receipt sample"),"Missing editable Word text");
- console.log("PASS: real loopback upload receipt, cross-job denial, editable Word and searchable PDF");
+ need(word.stdout.includes("Kite synthetic receipt sample")&&word.stdout.includes("Printed scan testing"),"Missing editable Word text from PDF or OCR image");
+ console.log("PASS: real grouped PDF and JPEG loopback upload receipt, cross-job denial, editable Word and searchable PDF");
 }finally{
  script.kill();
  if(script.exitCode===null&&script.signalCode===null)await new Promise(r=>script.once("exit",r));

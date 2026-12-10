@@ -8,3 +8,5 @@
 - [OpenAPI schema](https://kite-catalog-preflight.remotecrust32.chatgpt.site/openapi.json): Start with a free preview using synthetic data. Paid calls are a separate option.
 - [Feedback](https://kite-catalog-preflight.remotecrust32.chatgpt.site/feedback): Report tool issues without including private data.
 - [GitHub profile](https://github.com/yurs-kite): Project identity and future open-source work.
+
+- [WooCommerce CSV check](https://kite.innovarc.uk/woocommerce-csv-check/): Buyer guide, example, and a link to the free tool preview.

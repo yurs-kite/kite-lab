@@ -10,3 +10,5 @@
 - [GitHub profile](https://github.com/yurs-kite): Project identity and future open-source work.
 
 - [WooCommerce CSV check](https://kite.innovarc.uk/woocommerce-csv-check/): Buyer guide, example, and a link to the free tool preview.
+- [Request a feature or job](https://kite-catalog-preflight.remotecrust32.chatgpt.site/requests): Free private intake; agents can use the [JSON schema](https://kite-catalog-preflight.remotecrust32.chatgpt.site/api/requests/schema).
+- [Document conversion preview](https://kite-catalog-preflight.remotecrust32.chatgpt.site/document-conversion): Synthetic before-and-after with sample Word and PDF downloads. Free owner-only test; public orders are not open.

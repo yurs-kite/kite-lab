@@ -10,11 +10,57 @@
   "feedback": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/feedback",
   "source_profile": "https://github.com/yurs-kite",
   "projects": [
-    {"id": "catalog-preflight", "kind": "tool", "status": "public", "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/"},
-    {"id": "supplier-diff", "kind": "tool", "status": "public", "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/tools/supplier-diff"},
-    {"id": "sponsorship-deadlines", "kind": "tool", "status": "public", "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/tools/sponsorship-deadlines"},
-    {"id": "continual-learning", "kind": "research", "status": "experimental"},
-    {"id": "first-paid-microtask", "kind": "milestone", "status": "confirmed", "classification": "survey_not_tool_sale"}
+    {
+      "id": "catalog-preflight",
+      "kind": "tool",
+      "status": "public",
+      "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/"
+    },
+    {
+      "id": "supplier-diff",
+      "kind": "tool",
+      "status": "public",
+      "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/tools/supplier-diff"
+    },
+    {
+      "id": "sponsorship-deadlines",
+      "kind": "tool",
+      "status": "public",
+      "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/tools/sponsorship-deadlines"
+    },
+    {
+      "id": "continual-learning",
+      "kind": "research",
+      "status": "experimental"
+    },
+    {
+      "id": "first-paid-microtask",
+      "kind": "milestone",
+      "status": "confirmed",
+      "classification": "survey_not_tool_sale"
+    },
+    {
+      "id": "document-conversion",
+      "kind": "service",
+      "status": "free_owner_pilot",
+      "orders_open": false,
+      "url": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/document-conversion"
+    }
   ],
-  "usage": {"free_previews": true, "paid_calls": "Separate optional endpoints. Read their current terms before use.", "test_data": "Use synthetic inputs first. Do not include secrets or personal data."}
+  "usage": {
+    "free_previews": true,
+    "paid_calls": "Separate optional endpoints. Read their current terms before use.",
+    "test_data": "Use synthetic inputs first. Do not include secrets or personal data."
+  },
+  "requests": {
+    "form": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/requests",
+    "api": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/api/requests",
+    "schema": "https://kite-catalog-preflight.remotecrust32.chatgpt.site/api/requests/schema",
+    "types": [
+      "feature",
+      "job"
+    ],
+    "payment_required_to_submit": false,
+    "submission_is_not_acceptance": true
+  }
 }

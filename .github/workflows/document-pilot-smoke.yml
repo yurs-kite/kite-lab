@@ -1,0 +1,24 @@
+name: Document receiver smoke test
+on:
+  push:
+    branches: [test/document-conversion-direct]
+    paths: [document-pilot/**, .github/workflows/document-pilot-smoke.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-receiver:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install printed-document smoke dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr-eng python3-pil python3-docx libreoffice-writer fonts-dejavu-core unzip
+      - name: Run receipt and real-render tests using synthetic files
+        run: |
+          node document-pilot/pilot.test.mjs
+          node document-pilot/receipt.test.mjs
+          node document-pilot/server-smoke.mjs
+
